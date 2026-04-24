@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(255, 196, 225);
+    font-size: 20px;
+    text-align: center;
+}
+.caja{
+    background-color: rgb(255, 255, 255);
+    width: 1200px;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+.contenedor{
+background-color: deepskyblue;
+width: 1200px;
+margin: auto;
+height: 300px;
+}
+.card{
+    background-color: aqua;
+    display: inline-block;
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+@media(max-width:768px){
+    body{
+        background-color: rgb(255, 232, 249);
+    }
+    .caja{width: 90%;
+    }
+    .contenedor{
+        width: 100%;
+        padding: 10px;
+        height: 750px;
+    }
+    .card{
+        display: block;
+        width: 90%;
+        margin: auto;
+        margin-top: 20px;
+    }
+    .card1{
+background-color: khaki;
+    }
+    .card2{
+        background-color: greenyellow;
+    }
+    .card3{
+        background-color: lightskyblue;
+    }
+}
